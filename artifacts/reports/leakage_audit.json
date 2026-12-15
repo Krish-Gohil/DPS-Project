@@ -1,0 +1,32 @@
+{
+  "dataset_dir": "brain-tumor-mri-dataset",
+  "raw_counts": {
+    "train": 5600,
+    "test": 1600
+  },
+  "removed": {
+    "train_exact_duplicates": 132,
+    "train_near_duplicates": 484,
+    "test_cross_split_exact_leaks": 0,
+    "test_cross_split_near_leaks": 372,
+    "test_within_duplicates": 51
+  },
+  "clean_counts": {
+    "train": 4984,
+    "test": 1177
+  },
+  "clean_class_distribution": {
+    "train": {
+      "glioma": 1395,
+      "meningioma": 1374,
+      "notumor": 872,
+      "pituitary": 1343
+    },
+    "test": {
+      "glioma": 377,
+      "meningioma": 295,
+      "notumor": 110,
+      "pituitary": 395
+    }
+  }
+}

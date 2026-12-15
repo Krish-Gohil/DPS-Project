@@ -1,0 +1,488 @@
+[
+  {
+    "model_name": "scratch_cnn",
+    "display_name": "Scratch CNN (Baseline)",
+    "test_samples": 1177,
+    "misclassified_count": 277,
+    "accuracy": 0.7646559048428208,
+    "macro_precision": 0.7494677586726326,
+    "macro_recall": 0.8016111403041839,
+    "macro_f1": 0.7529138113628244,
+    "weighted_f1": 0.7643314915921285,
+    "mean_tumor_recall": 0.7415421264661844,
+    "per_class_metrics": {
+      "glioma": {
+        "precision": 0.8938775510204081,
+        "recall": 0.5809018567639257,
+        "f1_score": 0.7041800643086816,
+        "support": 377
+      },
+      "meningioma": {
+        "precision": 0.635593220338983,
+        "recall": 0.7627118644067796,
+        "f1_score": 0.6933744221879815,
+        "support": 295
+      },
+      "notumor": {
+        "precision": 0.5806451612903226,
+        "recall": 0.9818181818181818,
+        "f1_score": 0.7297297297297297,
+        "support": 110
+      },
+      "pituitary": {
+        "precision": 0.8877551020408163,
+        "recall": 0.8810126582278481,
+        "f1_score": 0.8843710292249047,
+        "support": 395
+      }
+    },
+    "confusion_matrix": [
+      [
+        219,
+        95,
+        51,
+        12
+      ],
+      [
+        14,
+        225,
+        24,
+        32
+      ],
+      [
+        1,
+        1,
+        108,
+        0
+      ],
+      [
+        11,
+        33,
+        3,
+        348
+      ]
+    ],
+    "confusion_matrix_plot": "artifacts/reports/scratch_cnn_confusion_matrix.png",
+    "misclassified_grid_plot": "artifacts/reports/scratch_cnn_misclassified.png",
+    "sample_misclassifications": [
+      {
+        "path": "Testing/glioma/Te-gl_1.jpg",
+        "true_class": "glioma",
+        "pred_class": "meningioma",
+        "confidence": 0.34941795468330383,
+        "true_class_prob": 0.011862602084875107
+      },
+      {
+        "path": "Testing/glioma/Te-gl_101.jpg",
+        "true_class": "glioma",
+        "pred_class": "meningioma",
+        "confidence": 0.4020293354988098,
+        "true_class_prob": 0.11064596474170685
+      },
+      {
+        "path": "Testing/glioma/Te-gl_102.jpg",
+        "true_class": "glioma",
+        "pred_class": "pituitary",
+        "confidence": 0.32763388752937317,
+        "true_class_prob": 0.2600415349006653
+      },
+      {
+        "path": "Testing/glioma/Te-gl_103.jpg",
+        "true_class": "glioma",
+        "pred_class": "notumor",
+        "confidence": 0.7255074977874756,
+        "true_class_prob": 0.048454947769641876
+      },
+      {
+        "path": "Testing/glioma/Te-gl_104.jpg",
+        "true_class": "glioma",
+        "pred_class": "meningioma",
+        "confidence": 0.6227485537528992,
+        "true_class_prob": 0.2764842212200165
+      },
+      {
+        "path": "Testing/glioma/Te-gl_106.jpg",
+        "true_class": "glioma",
+        "pred_class": "notumor",
+        "confidence": 0.9538416266441345,
+        "true_class_prob": 0.016406705603003502
+      },
+      {
+        "path": "Testing/glioma/Te-gl_109.jpg",
+        "true_class": "glioma",
+        "pred_class": "meningioma",
+        "confidence": 0.4822804033756256,
+        "true_class_prob": 0.1466445028781891
+      },
+      {
+        "path": "Testing/glioma/Te-gl_110.jpg",
+        "true_class": "glioma",
+        "pred_class": "meningioma",
+        "confidence": 0.6187874674797058,
+        "true_class_prob": 0.26335713267326355
+      },
+      {
+        "path": "Testing/glioma/Te-gl_113.jpg",
+        "true_class": "glioma",
+        "pred_class": "pituitary",
+        "confidence": 0.3839418590068817,
+        "true_class_prob": 0.16380733251571655
+      },
+      {
+        "path": "Testing/glioma/Te-gl_115.jpg",
+        "true_class": "glioma",
+        "pred_class": "meningioma",
+        "confidence": 0.531019389629364,
+        "true_class_prob": 0.01675378531217575
+      },
+      {
+        "path": "Testing/glioma/Te-gl_119.jpg",
+        "true_class": "glioma",
+        "pred_class": "meningioma",
+        "confidence": 0.6306688785552979,
+        "true_class_prob": 0.27269354462623596
+      },
+      {
+        "path": "Testing/glioma/Te-gl_126.jpg",
+        "true_class": "glioma",
+        "pred_class": "notumor",
+        "confidence": 0.5021350979804993,
+        "true_class_prob": 0.004209480714052916
+      },
+      {
+        "path": "Testing/glioma/Te-gl_129.jpg",
+        "true_class": "glioma",
+        "pred_class": "notumor",
+        "confidence": 0.7614504098892212,
+        "true_class_prob": 0.004384920466691256
+      },
+      {
+        "path": "Testing/glioma/Te-gl_130.jpg",
+        "true_class": "glioma",
+        "pred_class": "meningioma",
+        "confidence": 0.558475136756897,
+        "true_class_prob": 0.3148728311061859
+      },
+      {
+        "path": "Testing/glioma/Te-gl_131.jpg",
+        "true_class": "glioma",
+        "pred_class": "pituitary",
+        "confidence": 0.5446317195892334,
+        "true_class_prob": 0.11285869777202606
+      },
+      {
+        "path": "Testing/glioma/Te-gl_133.jpg",
+        "true_class": "glioma",
+        "pred_class": "notumor",
+        "confidence": 0.9897302389144897,
+        "true_class_prob": 0.00705281225964427
+      },
+      {
+        "path": "Testing/glioma/Te-gl_134.jpg",
+        "true_class": "glioma",
+        "pred_class": "meningioma",
+        "confidence": 0.34121376276016235,
+        "true_class_prob": 0.33970144391059875
+      },
+      {
+        "path": "Testing/glioma/Te-gl_135.jpg",
+        "true_class": "glioma",
+        "pred_class": "meningioma",
+        "confidence": 0.45536014437675476,
+        "true_class_prob": 0.38751691579818726
+      },
+      {
+        "path": "Testing/glioma/Te-gl_138.jpg",
+        "true_class": "glioma",
+        "pred_class": "meningioma",
+        "confidence": 0.3873778283596039,
+        "true_class_prob": 0.34987980127334595
+      },
+      {
+        "path": "Testing/glioma/Te-gl_14.jpg",
+        "true_class": "glioma",
+        "pred_class": "meningioma",
+        "confidence": 0.8034203052520752,
+        "true_class_prob": 0.16509447991847992
+      },
+      {
+        "path": "Testing/glioma/Te-gl_140.jpg",
+        "true_class": "glioma",
+        "pred_class": "pituitary",
+        "confidence": 0.42536163330078125,
+        "true_class_prob": 0.013550801202654839
+      },
+      {
+        "path": "Testing/glioma/Te-gl_143.jpg",
+        "true_class": "glioma",
+        "pred_class": "meningioma",
+        "confidence": 0.4815249741077423,
+        "true_class_prob": 0.027236701920628548
+      },
+      {
+        "path": "Testing/glioma/Te-gl_144.jpg",
+        "true_class": "glioma",
+        "pred_class": "notumor",
+        "confidence": 0.7689815163612366,
+        "true_class_prob": 0.017092537134885788
+      },
+      {
+        "path": "Testing/glioma/Te-gl_149.jpg",
+        "true_class": "glioma",
+        "pred_class": "meningioma",
+        "confidence": 0.8268684148788452,
+        "true_class_prob": 0.15187153220176697
+      },
+      {
+        "path": "Testing/glioma/Te-gl_15.jpg",
+        "true_class": "glioma",
+        "pred_class": "meningioma",
+        "confidence": 0.5098657011985779,
+        "true_class_prob": 0.03475266695022583
+      }
+    ]
+  },
+  {
+    "model_name": "efficientnet_b0",
+    "display_name": "EfficientNet-B0 (Transfer Learning)",
+    "test_samples": 1177,
+    "misclassified_count": 79,
+    "accuracy": 0.9328802039082413,
+    "macro_precision": 0.9165897535267431,
+    "macro_recall": 0.947364951112482,
+    "macro_f1": 0.9258282164206488,
+    "weighted_f1": 0.9324011448072425,
+    "mean_tumor_recall": 0.9298199348166426,
+    "per_class_metrics": {
+      "glioma": {
+        "precision": 1.0,
+        "recall": 0.8063660477453581,
+        "f1_score": 0.8928046989720999,
+        "support": 377
+      },
+      "meningioma": {
+        "precision": 0.8443804034582133,
+        "recall": 0.9932203389830508,
+        "f1_score": 0.9127725856697819,
+        "support": 295
+      },
+      "notumor": {
+        "precision": 0.8270676691729323,
+        "recall": 1.0,
+        "f1_score": 0.9053497942386831,
+        "support": 110
+      },
+      "pituitary": {
+        "precision": 0.9949109414758269,
+        "recall": 0.9898734177215189,
+        "f1_score": 0.9923857868020305,
+        "support": 395
+      }
+    },
+    "confusion_matrix": [
+      [
+        304,
+        50,
+        23,
+        0
+      ],
+      [
+        0,
+        293,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        110,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        391
+      ]
+    ],
+    "confusion_matrix_plot": "artifacts/reports/efficientnet_b0_confusion_matrix.png",
+    "misclassified_grid_plot": "artifacts/reports/efficientnet_b0_misclassified.png",
+    "sample_misclassifications": [
+      {
+        "path": "Testing/glioma/Te-gl_102.jpg",
+        "true_class": "glioma",
+        "pred_class": "meningioma",
+        "confidence": 0.9303231239318848,
+        "true_class_prob": 0.004119597841054201
+      },
+      {
+        "path": "Testing/glioma/Te-gl_106.jpg",
+        "true_class": "glioma",
+        "pred_class": "meningioma",
+        "confidence": 0.9958270192146301,
+        "true_class_prob": 2.7638229767035227e-06
+      },
+      {
+        "path": "Testing/glioma/Te-gl_109.jpg",
+        "true_class": "glioma",
+        "pred_class": "meningioma",
+        "confidence": 0.9953336119651794,
+        "true_class_prob": 1.779246304067783e-05
+      },
+      {
+        "path": "Testing/glioma/Te-gl_115.jpg",
+        "true_class": "glioma",
+        "pred_class": "meningioma",
+        "confidence": 0.9781856536865234,
+        "true_class_prob": 0.00655701057985425
+      },
+      {
+        "path": "Testing/glioma/Te-gl_126.jpg",
+        "true_class": "glioma",
+        "pred_class": "meningioma",
+        "confidence": 0.9981252551078796,
+        "true_class_prob": 2.190069790231064e-05
+      },
+      {
+        "path": "Testing/glioma/Te-gl_129.jpg",
+        "true_class": "glioma",
+        "pred_class": "notumor",
+        "confidence": 0.8229745030403137,
+        "true_class_prob": 2.4685818061698228e-05
+      },
+      {
+        "path": "Testing/glioma/Te-gl_133.jpg",
+        "true_class": "glioma",
+        "pred_class": "notumor",
+        "confidence": 0.9816660284996033,
+        "true_class_prob": 0.00017404583923052996
+      },
+      {
+        "path": "Testing/glioma/Te-gl_14.jpg",
+        "true_class": "glioma",
+        "pred_class": "meningioma",
+        "confidence": 0.9805246591567993,
+        "true_class_prob": 0.019465919584035873
+      },
+      {
+        "path": "Testing/glioma/Te-gl_140.jpg",
+        "true_class": "glioma",
+        "pred_class": "meningioma",
+        "confidence": 0.7501692771911621,
+        "true_class_prob": 0.22413010895252228
+      },
+      {
+        "path": "Testing/glioma/Te-gl_143.jpg",
+        "true_class": "glioma",
+        "pred_class": "notumor",
+        "confidence": 0.9171406626701355,
+        "true_class_prob": 0.034920584410429
+      },
+      {
+        "path": "Testing/glioma/Te-gl_144.jpg",
+        "true_class": "glioma",
+        "pred_class": "meningioma",
+        "confidence": 0.5251895785331726,
+        "true_class_prob": 0.01905873976647854
+      },
+      {
+        "path": "Testing/glioma/Te-gl_15.jpg",
+        "true_class": "glioma",
+        "pred_class": "meningioma",
+        "confidence": 0.9510321021080017,
+        "true_class_prob": 0.00936819612979889
+      },
+      {
+        "path": "Testing/glioma/Te-gl_151.jpg",
+        "true_class": "glioma",
+        "pred_class": "meningioma",
+        "confidence": 0.9960647225379944,
+        "true_class_prob": 0.0021782678086310625
+      },
+      {
+        "path": "Testing/glioma/Te-gl_157.jpg",
+        "true_class": "glioma",
+        "pred_class": "meningioma",
+        "confidence": 0.9433015584945679,
+        "true_class_prob": 0.05669765546917915
+      },
+      {
+        "path": "Testing/glioma/Te-gl_158.jpg",
+        "true_class": "glioma",
+        "pred_class": "meningioma",
+        "confidence": 0.5491878390312195,
+        "true_class_prob": 0.45068445801734924
+      },
+      {
+        "path": "Testing/glioma/Te-gl_159.jpg",
+        "true_class": "glioma",
+        "pred_class": "meningioma",
+        "confidence": 0.9173554182052612,
+        "true_class_prob": 3.4108757063222583e-06
+      },
+      {
+        "path": "Testing/glioma/Te-gl_160.jpg",
+        "true_class": "glioma",
+        "pred_class": "meningioma",
+        "confidence": 0.998379111289978,
+        "true_class_prob": 4.66859000880504e-06
+      },
+      {
+        "path": "Testing/glioma/Te-gl_166.jpg",
+        "true_class": "glioma",
+        "pred_class": "notumor",
+        "confidence": 0.9449546337127686,
+        "true_class_prob": 0.04231210798025131
+      },
+      {
+        "path": "Testing/glioma/Te-gl_167.jpg",
+        "true_class": "glioma",
+        "pred_class": "notumor",
+        "confidence": 0.990446925163269,
+        "true_class_prob": 0.0029475244227796793
+      },
+      {
+        "path": "Testing/glioma/Te-gl_171.jpg",
+        "true_class": "glioma",
+        "pred_class": "meningioma",
+        "confidence": 0.9999722242355347,
+        "true_class_prob": 1.3425426914182026e-05
+      },
+      {
+        "path": "Testing/glioma/Te-gl_184.jpg",
+        "true_class": "glioma",
+        "pred_class": "meningioma",
+        "confidence": 0.6089769005775452,
+        "true_class_prob": 0.39101603627204895
+      },
+      {
+        "path": "Testing/glioma/Te-gl_187.jpg",
+        "true_class": "glioma",
+        "pred_class": "meningioma",
+        "confidence": 0.9177888035774231,
+        "true_class_prob": 0.014234117232263088
+      },
+      {
+        "path": "Testing/glioma/Te-gl_189.jpg",
+        "true_class": "glioma",
+        "pred_class": "notumor",
+        "confidence": 0.9840891361236572,
+        "true_class_prob": 3.5046599577981397e-07
+      },
+      {
+        "path": "Testing/glioma/Te-gl_196.jpg",
+        "true_class": "glioma",
+        "pred_class": "notumor",
+        "confidence": 0.5410252809524536,
+        "true_class_prob": 0.011348246596753597
+      },
+      {
+        "path": "Testing/glioma/Te-gl_199.jpg",
+        "true_class": "glioma",
+        "pred_class": "meningioma",
+        "confidence": 0.5724582076072693,
+        "true_class_prob": 0.2802346348762512
+      }
+    ]
+  }
+]

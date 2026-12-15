@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+.venv/
+venv/
+env/
+.env
+.cursor/
+.idea/
+.vscode/
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
